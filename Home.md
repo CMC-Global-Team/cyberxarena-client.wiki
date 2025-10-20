@@ -1,7 +1,7 @@
 # 🏠 CyberX Arena Client - Home Wiki
 <div align="center">
 
-# 🎮 CyberX Arena Server
+# 🎮 CyberX Arena Client
 ## Internet Cafe Management System
 
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-brightgreen.svg)](https://spring.io/projects/spring-boot)
@@ -10,7 +10,7 @@
 [![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black.svg)](https://vercel.com/)
 [![Railway](https://img.shields.io/badge/Database-Railway-yellow.svg)](https://railway.app/)
 
-**A modern, scalable backend system for internet cafe management**
+**A modern, scalable frontend system for internet cafe management**
 
 [🚀 Live Demo](https://cyberxarena-server-ov1ynix91-phamthangph13s-projects.vercel.app/) • [📚 Documentation](./README.md) • [💻 GitHub](https://github.com/your-repo)
 
